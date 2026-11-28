@@ -1,0 +1,12 @@
+/build/
+/.venv/
+/dist/
+.DS_Store
+__pycache__/
+*.py[cod]
+/previews/*
+!/previews/Cherry Rain - Blossom Hue Cycle.png
+!/previews/Cherry Rain - Canopy Hue Cycle.mp4
+!/previews/Sound Auditions/
+/previews/Sound Auditions/*
+!/previews/Sound Auditions/[0-9][0-9] *.wav
