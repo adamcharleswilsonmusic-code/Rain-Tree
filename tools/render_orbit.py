@@ -18,7 +18,7 @@ def main():
         if not candidate.is_file():
             raise SystemExit("Set FFMPEG to an installed ffmpeg binary.")
         ffmpeg = str(candidate)
-    destination = ROOT / "previews/cherry-rain.mp4"
+    destination = ROOT / "previews/rain-tree.mp4"
     destination.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(dir=destination.parent) as folder:
         tmp = Path(folder)

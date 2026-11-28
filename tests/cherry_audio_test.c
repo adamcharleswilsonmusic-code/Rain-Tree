@@ -330,6 +330,6 @@ int main(void)
     check_playing();
     check_rain();
     check_cascade_audio();
-    puts("Cherry Rain audio checks passed.");
+    puts("Rain Tree audio checks passed.");
     return 0;
 }

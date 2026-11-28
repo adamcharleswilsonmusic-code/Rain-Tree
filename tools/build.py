@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-only
 # Copyright (C) 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments
-"""Build Cherry Rain: the app, the update loader, and an installable .fwsc package.
+"""Build Rain Tree: the app, the update loader, and an installable .fwsc package.
 
   tools/build.py [--release X.Y[-suffix]]
 
 Outputs in build/: omni.bin (app), loader/ota.bin (update loader),
-and cherry-rain-<version>.fwsc (package). See README.md for build requirements.
+and rain-tree-<version>.fwsc (package). See README.md for build requirements.
 
 The JieLi toolchain is Linux x86-64 only. JIELI_TOOLCHAIN points at it; on
 macOS (or with JIELI_DOCKER=1) each tool runs in a linux/amd64 container.
@@ -53,8 +53,8 @@ SDK_SHA256 = {
     "cfg/eq_cfg_hw.bin": "41167491bffed4651750719c973d2758adeb9021a5670d02d6a53c85ed80ea7d",
 }
 
-PRODUCT = "FM-1_8810312"             # Cherry Rain 1.3.12
-VERSION = "1.3.12"
+PRODUCT = "FM-1_8810313"             # Rain Tree 1.3.13
+VERSION = "1.3.13"
 
 
 def toolchain():
@@ -359,7 +359,7 @@ def main():
     ap.add_argument("--release", metavar="X.Y[.Z]", help="build an explicitly versioned firmware package")
     ap.add_argument("--sdk", type=Path, help="JieLi AC79 SDK checkout (default: $AC79_SDK)")
     a = ap.parse_args()
-    name = f"cherry-rain-{VERSION}.fwsc"
+    name = f"rain-tree-{VERSION}.fwsc"
     if a.release:
         # Identity FM-1_88 + one-digit major, two-digit minor and patch.
         # The updater matches the model prefix and expects digits after the underscore.
@@ -368,7 +368,7 @@ def main():
             raise SystemExit(f"--release {a.release}: use X.Y[.Z][-suffix], one digit for major, up to two for minor and patch")
         PRODUCT = "FM-1_88%01d%02d%02d" % (int(m[1]), int(m[2]), int(m[3] or 0))
         VERSION = a.release.upper()
-        name = f"cherry-rain-{a.release}.fwsc"
+        name = f"rain-tree-{a.release}.fwsc"
     fm1pkg_make.SDK = a.sdk
     for rel, sha in SDK_SHA256.items():          # fail early without the SDK
         if hashlib.sha256(fm1pkg_make.sdk_file(rel)).hexdigest() != sha:

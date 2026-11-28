@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read audio and frame counters from Cherry Rain without changing its settings."""
+"""Read audio and frame counters from Rain Tree without changing its settings."""
 import argparse
 import struct
 import time
@@ -27,12 +27,12 @@ def counters(link):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--identity", default="FM-1_8810312", help="expected Cherry Rain release identity")
+    parser.add_argument("--identity", default="FM-1_8810313", help="expected Rain Tree release identity")
     parser.add_argument("--port", help="MIDI port on which to look for the instrument")
     args = parser.parse_args()
     device = Updater(MidoBackend(), args.port).find(want=lambda identity: identity.text == args.identity)
     if device is None:
-        raise SystemExit("Cherry Rain did not answer the identity check.")
+        raise SystemExit("Rain Tree did not answer the identity check.")
     try:
         first = counters(device.link)
         time.sleep(6)

@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* Original stereo echo and diffuse room for Cherry Rain. Both use a 22.05 kHz
+/* Original stereo echo and diffuse room for Rain Tree. Both use a 22.05 kHz
  * wet path; the dry pluck remains full-rate. Parameters are published in one
  * aligned word. All oscillator-independent state belongs to the audio thread. */
 #include "cherry_fx.h"

@@ -1,4 +1,4 @@
-# Cherry Rain 1.3.12 · FM-1 quick start
+# Rain Tree 1.3.13 · FM-1 quick start
 
 Eight branches, eight tuned strings. A falling drop plucks the branch it hits. Sometimes it lands on a lower branch for a softer second note. The drifting petals are silent.
 

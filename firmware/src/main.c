@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* Cherry Rain firmware for the M-VAVE FM-1. The board platform and panel
+/* Rain Tree firmware for the M-VAVE FM-1. The board platform and panel
  * share a translation unit. The instrument is compiled separately. */
 #include <stdint.h>
 #include "fm1_time.h"
@@ -35,7 +35,7 @@ static inline int32_t clamp(int32_t v, int32_t lo, int32_t hi) { return v < lo ?
 #endif
 #define FELUCCA_UAC OM_UAC
 #ifndef FELUCCA_ID
-#define FELUCCA_ID "FM-1_8810312" /* package and USB MIDI identity (tools/build.py) */
+#define FELUCCA_ID "FM-1_8810313" /* package and USB MIDI identity (tools/build.py) */
 #endif
 #define LOOM_USB_ID FELUCCA_ID
 #include "usb.c"

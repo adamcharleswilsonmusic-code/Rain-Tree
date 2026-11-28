@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only
- * Original Cherry Rain audition models, specialized for the FM-1 audio thread.
+ * Original Rain Tree audition models, specialized for the FM-1 audio thread.
  * A coupled oscillator avoids subtraction of near-equal pole coefficients at
  * low notes. Each mode retires independently as its tail becomes inaudible.
  * Strike coefficients are computed once; the sample loop needs no libm. */

@@ -3,7 +3,7 @@
 # Run from the project root: tests/run.sh [current.fwsc [previous.fwsc]]
 set -eu
 cd "$(dirname "$0")/.."
-current=${1:-build/cherry-rain-1.3.12.fwsc}
+current=${1:-build/rain-tree-1.3.13.fwsc}
 previous=${2:-}
 if [ "$#" -gt 2 ] || [ ! -f "$current" ]; then
     echo "Usage: tests/run.sh [current.fwsc [previous.fwsc]]. Build with ./build.sh first, or supply a package." >&2
@@ -15,7 +15,7 @@ if [ -n "$previous" ] && [ ! -f "$previous" ]; then
 fi
 
 cc=${CC:-cc}
-out=$(mktemp -d "${TMPDIR:-/tmp}/cherry-tests.XXXXXX")
+out=$(mktemp -d "${TMPDIR:-/tmp}/rain-tree-tests.XXXXXX")
 trap 'rm -rf "$out"' EXIT
 trap 'exit 1' HUP INT TERM
 compile() {
@@ -43,4 +43,4 @@ if [ -n "$previous" ]; then
 else
     "$out/ldr" "$current"
 fi
-echo "All ten Cherry Rain host test suites passed."
+echo "All ten Rain Tree host test suites passed."

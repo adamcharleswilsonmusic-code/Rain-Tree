@@ -18,7 +18,7 @@
 #define ST_PAYLOAD_OFF 256u
 #define ST_PAYLOAD_MAX (ST_SECTOR - ST_PAYLOAD_OFF)
 
-/* The Cherry pair immediately precedes the update loader's staging area. */
+/* The blossom storage pair immediately precedes the update loader's staging area. */
 typedef struct {
     uint32_t magic;
     uint16_t type, slot;

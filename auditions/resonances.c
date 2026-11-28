@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
-/* Cherry Rain audition engines. Stereo float at 44.1 kHz. */
+/* Rain Tree audition engines. Stereo float at 44.1 kHz. */
 #include <math.h>
 #include <stdint.h>
 #include <string.h>

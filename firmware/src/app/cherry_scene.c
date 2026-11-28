@@ -1,5 +1,5 @@
 /* SPDX-License-Identifier: GPL-3.0-only
- * Cherry Rain. World units are approximately one LCD pixel at the tree's
+ * Rain Tree. World units are approximately one LCD pixel at the tree's
  * center. The camera orbits a single shared-vertex tree mesh. */
 #include "cherry_scene.h"
 

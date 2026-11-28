@@ -1,17 +1,16 @@
-# Install Cherry Rain 1.3.12 on an FM-1
+# Install Rain Tree 1.3.13 on an FM-1
 
-This installs Cherry Rain in place of the instrument currently running on your M-VAVE FM-1. The update was tested over USB on a physical FM-1 running Cherry Rain 1.3.11.
+This installs Rain Tree in place of the instrument currently running on your M-VAVE FM-1. If you are upgrading from Cherry Rain 1.3.12, the installer will show its current USB identity as `FM-1_8810312` before the update.
 
 ## Get the release
 
-Download and extract the **v1.3.12 source archive**, or check out that tag. It includes the installer and the ready-to-install firmware. Open a terminal in the extracted folder, where you can see `requirements-install.txt`. [Firmware file](releases/v1.3.12/cherry-rain-1.3.12.fwsc?raw=true) · [Release checksum](releases/v1.3.12/SHA256SUMS)
+Download and extract the **v1.3.13 source archive**, or check out that tag. It includes the installer and the ready-to-install firmware. Open a terminal in the extracted folder, where you can see `requirements-install.txt`. [Firmware file](releases/v1.3.13/rain-tree-1.3.13.fwsc?raw=true) · [Release checksum](releases/v1.3.13/SHA256SUMS)
 
 | Release detail | Expected value |
 | --- | --- |
-| Package | `cherry-rain-1.3.12.fwsc` |
-| File size | 609,657 bytes |
-| SHA-256 | `d59df8d862cda1b2d599aea9c45aa46c033040e489cd5a598ac6ecdeacd12e43` |
-| USB identity after the update | `FM-1_8810312` |
+| Package | `rain-tree-1.3.13.fwsc` |
+| SHA-256 | `5298620b5f3ca2ee2d828218efeaf7f22efc16de779f3e08e9d0e8754bd7300d` |
+| USB identity after the update | `FM-1_8810313` |
 
 ## Install over USB
 
@@ -36,17 +35,17 @@ Download and extract the **v1.3.12 source archive**, or check out that tag. It i
 3. Check the download and read the identity of the connected instrument. The first command prints the SHA-256 for comparison with the table above. The second displays the current firmware identity and MIDI port.
 
    ```sh
-   python -c "import hashlib, pathlib; print(hashlib.sha256(pathlib.Path('releases/v1.3.12/cherry-rain-1.3.12.fwsc').read_bytes()).hexdigest())"
+   python -c "import hashlib, pathlib; print(hashlib.sha256(pathlib.Path('releases/v1.3.13/rain-tree-1.3.13.fwsc').read_bytes()).hexdigest())"
    python tools/fm1_install.py --info
    ```
 
 4. If the checksum matches and the port belongs to your FM-1, start the update. The installer displays the package and device and asks for confirmation. Enter `y` to proceed.
 
    ```sh
-   python tools/fm1_install.py releases/v1.3.12/cherry-rain-1.3.12.fwsc
+   python tools/fm1_install.py releases/v1.3.13/rain-tree-1.3.13.fwsc
    ```
 
-   Keep USB connected while the instrument checks the package, enters update mode, writes the firmware, and restarts. Wait for **`done: the FM-1 runs FM-1_8810312`**. Once the flowering tree appears, press a key to pluck a branch. [Quick-start guide](QUICKSTART.md)
+   Keep USB connected while the instrument checks the package, enters update mode, writes the firmware, and restarts. Wait for **`done: the FM-1 runs FM-1_8810313`**. Once the flowering tree appears, press a key to pluck a branch. [Quick-start guide](QUICKSTART.md)
 
 ## If the update stops
 
@@ -54,5 +53,5 @@ Download and extract the **v1.3.12 source archive**, or check out that tag. It i
 | --- | --- |
 | `FM-1 not found` | Check the data cable and close MIDI applications. Run `--info` again. If the listed input has an unexpected name, add `--port "part of the name"` to both the info and install commands. |
 | The loader did not appear, or the write was interrupted | Once the installer has stopped, reconnect USB and run the same install command again. If the device reports an `ota-` identity, the installer recognizes the waiting loader and writes the package. |
-| The write finished but the FM-1 did not return | After the installer times out, power-cycle the FM-1 and run `--info`. The expected running identity is `FM-1_8810312`. |
-| The screen says **CHERRY RAIN SAFE MODE** | Two failed starts can open this screen. USB-MIDI stays available for reinstalling with the same command. Press **PLAY** if you want to retry the installed instrument first. |
+| The write finished but the FM-1 did not return | After the installer times out, power-cycle the FM-1 and run `--info`. The expected running identity is `FM-1_8810313`. |
+| The screen says **RAIN TREE SAFE MODE** | Two failed starts can open this screen. USB-MIDI stays available for reinstalling with the same command. Press **PLAY** if you want to retry the installed instrument first. |

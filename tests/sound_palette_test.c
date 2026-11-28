@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: GPL-3.0-only */
 /* From the project root:
    cc -O2 -std=c11 tests/sound_palette_test.c firmware/src/dsp/cherry_audio.c firmware/src/dsp/cherry_fx.c -lm
-   -o /tmp/cherry-sounds && /tmp/cherry-sounds The reference audio is the actual, gain-matched audition the
+   -o /tmp/rain-tree-sounds && /tmp/rain-tree-sounds The reference audio is the actual, gain-matched audition the
    musician selected. */
 #include "../firmware/src/dsp/cherry_audio.h"
 #include <math.h>

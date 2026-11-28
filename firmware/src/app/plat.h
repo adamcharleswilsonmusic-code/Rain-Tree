@@ -46,7 +46,7 @@ int plat_store_save(uint32_t obj, const void *src, uint32_t len);   /* 0 = ok */
 #define PLAT_STORE_MAX 3840u           /* bytes per object */
 enum { OBJ_PROJ, OBJ_PANEL, OBJ_CHERRY, OBJ_NOBJ };
 #define PLAT_STORE_OCCUPIED (-10)
-/* Two sectors each. Cherry settings at 0xDE000 follow the panel calibration
+/* Two sectors each. Blossom settings at 0xDE000 follow the panel calibration
  * at 0xDC000. The inherited project area at 0xFC000 is separate. */
 
 /* audio load in % of the render budget, and xruns since boot (device: from the ISR) */

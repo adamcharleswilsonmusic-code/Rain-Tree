@@ -1,4 +1,4 @@
-"""Render seven Cherry Rain auditions with the same performance and listening level."""
+"""Render seven Rain Tree auditions with the same performance and listening level."""
 import array
 import ctypes as c
 import math
@@ -115,7 +115,7 @@ def main():
             if reel: reel.extend(gap)
             reel.extend(pcm)
             print(f"{name}: {loud:.1f} → {target:.1f} LUFS, {peak+target-loud:.1f} dBTP")
-        master = "Cherry Rain - Seven Sounds.wav"
+        master = "Rain Tree - Seven Sounds.wav"
         write_wav(folder / master, reel)
         for filename in [*outputs, master]:
             (folder / filename).replace(DESTINATION / filename)

@@ -1,10 +1,12 @@
-# Cherry Rain
+# Rain Tree
 
 An ambient plucked-string instrument for the M-VAVE FM-1. Each of eight flowering branches has a tuned string. A raindrop plucks it on impact. Some drops fall from an upper branch onto a lower one for a quieter answering note. The camera takes two minutes to orbit the tree, and loose petals and occasional leaves drift down in silence. The blossoms and leaves cycle through their hues in about 66 seconds, even when the rain is paused.
 
-![Cherry Rain on the FM-1 display at six points in the blossom color cycle](previews/Cherry%20Rain%20-%20Blossom%20Hue%20Cycle.png)
+![Rain Tree on the FM-1 display at six points in the blossom color cycle](previews/Rain%20Tree%20-%20Blossom%20Hue%20Cycle.png)
 
-[Download the firmware](releases/v1.3.12/cherry-rain-1.3.12.fwsc?raw=true) · [Install on an FM-1](INSTALL.md) · [Quick-start guide](QUICKSTART.md) · [Watch the canopy change color](previews/Cherry%20Rain%20-%20Canopy%20Hue%20Cycle.mp4)
+[Download Rain Tree 1.3.13](releases/v1.3.13/rain-tree-1.3.13.fwsc?raw=true) · [Install on an FM-1](INSTALL.md) · [Quick-start guide](QUICKSTART.md) · [Watch the canopy change color](previews/Rain%20Tree%20-%20Canopy%20Hue%20Cycle.mp4)
+
+Rain Tree is the new name for Cherry Rain. You can recall a blossom saved in Cherry Rain 1.3.12 with **ARP**.
 
 ## Quick start
 
@@ -35,16 +37,16 @@ Each startup selects **Silk Bloom**. A new blossom plays in D major pentatonic. 
 | SEL button | Show the current root and scale |
 | Home | Return to the tree from either menu and dismiss any message. Your current edits stay active. |
 | Save | Store the current blossom, including its sound, effects, and range. The screen shows **Blossom saved**. |
-| ARP | Recall the last saved blossom and its sound. The screen shows **Blossom loaded**, or **No saved blossom** if the slot is empty. At startup, Cherry Rain restores the settings and selects Silk Bloom. Recalling a version 1.0 blossom selects Rain Resonator. |
+| ARP | Recall the last saved blossom and its sound. The screen shows **Blossom loaded**, or **No saved blossom** if the slot is empty. At startup, Rain Tree restores the settings and selects Silk Bloom. Recalling a version 1.0 blossom selects Rain Resonator. |
 
 If SAVE displays **Storage in use**, the space reserved for your blossom already contains another instrument’s data. The current settings still work for this session.
 
 ## Building and tests
 
-The build guide covers the compiler and SDK, a fresh-checkout firmware build, and the sound, display, controls, and installer tests. [Build and test Cherry Rain](BUILDING.md)
+The build guide covers the compiler and SDK, a fresh-checkout firmware build, and the sound, display, controls, and installer tests. [Build and test Rain Tree](BUILDING.md)
 
 ## Credits and licensing
 
-Dillon Bastan’s *Tree Tone* for Ableton Live inspired the idea of rain playing tuned branches. Cherry Rain’s scene, sounds and controls were developed for the FM-1. [Read about Tree Tone](https://www.ableton.com/en/packs/inspired-nature/)
+Dillon Bastan’s *Tree Tone* for Ableton Live inspired the idea of rain playing tuned branches. Rain Tree’s scene, sounds and controls were developed for the FM-1. [Read about Tree Tone](https://www.ableton.com/en/packs/inspired-nature/)
 
-Cherry Rain uses the Felucca FM-1 platform by Leo Kuroshita and Hügelton Instruments, through X0X and FoMni. See the notices for the platform, fonts and the JieLi components used in the firmware package. [Third-party notices](THIRD_PARTY_NOTICES.md) · [GNU General Public License, version 3](LICENSE)
+Rain Tree uses the Felucca FM-1 platform by Leo Kuroshita and Hügelton Instruments, through X0X and FoMni. See the notices for the platform, fonts and the JieLi components used in the firmware package. [Third-party notices](THIRD_PARTY_NOTICES.md) · [GNU General Public License, version 3](LICENSE)

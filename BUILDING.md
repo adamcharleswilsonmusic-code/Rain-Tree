@@ -1,6 +1,6 @@
-# Building Cherry Rain
+# Building Rain Tree
 
-The following steps rebuild Cherry Rain 1.3.12 for the M‑VAVE FM‑1. Run the commands from the project root. The build and tests run on your computer. You can leave the instrument disconnected.
+The following steps rebuild Rain Tree 1.3.13 for the M‑VAVE FM‑1. Run the commands from the project root. The build and tests run on your computer. You can leave the instrument disconnected.
 
 ## Build tools
 
@@ -16,7 +16,7 @@ export AC79_SDK="$HOME/fw-AC79_AIoT_SDK"
 
 The reference SDK commit is `d179b4484759423312073f5fbb232501aa491047`. You can check it with `git -C "$AC79_SDK" rev-parse HEAD`. The packager verifies the three SDK binary inputs against their recorded SHA‑256 hashes.
 
-The vendor download URL can change what it serves. The release used `jieli-linux-toolchains-20260730.1`, with JieLi clang 4.0.1. Check the compiler before comparing builds. The expected SHA‑256 is `c45189ee624de0430deb0db02e6dce171fb5538e7fe323e3964dc8ac6236240f`.
+The vendor download URL can change what it serves. The reference toolchain is `jieli-linux-toolchains-20260730.1`, with JieLi clang 4.0.1. Check the compiler before comparing builds. The expected SHA‑256 is `c45189ee624de0430deb0db02e6dce171fb5538e7fe323e3964dc8ac6236240f`.
 
 ```sh
 python3 -c 'import hashlib, os, pathlib; print(hashlib.sha256((pathlib.Path(os.environ["JIELI_TOOLCHAIN"]) / "pi32v2/bin/clang").read_bytes()).hexdigest())'
@@ -29,10 +29,10 @@ If that differs, point `JIELI_TOOLCHAIN` at an installation of the stated toolch
 ```sh
 unset X0X_FONTSET X0X_FONT_DIRS OM_CDC JIELI_DOCKER_IMAGE
 ./build.sh
-python3 -c 'import hashlib, pathlib; p=pathlib.Path("build/cherry-rain-1.3.12.fwsc"); print(hashlib.sha256(p.read_bytes()).hexdigest())'
+python3 -c 'import hashlib, pathlib; p=pathlib.Path("build/rain-tree-1.3.13.fwsc"); print(hashlib.sha256(p.read_bytes()).hexdigest())'
 ```
 
-The installable package is `build/cherry-rain-1.3.12.fwsc`. Its release SHA‑256 is `d59df8d862cda1b2d599aea9c45aa46c033040e489cd5a598ac6ecdeacd12e43`. The build also produces the application in `build/omni.bin` and the update loader in `build/loader/ota.bin`. To build with a different product version, pass `--release X.Y.Z` to `./build.sh`. Its package identity and checksum will change.
+The installable package is `build/rain-tree-1.3.13.fwsc`. Its release SHA‑256 is `5298620b5f3ca2ee2d828218efeaf7f22efc16de779f3e08e9d0e8754bd7300d`. The build also produces the application in `build/omni.bin` and the update loader in `build/loader/ota.bin`. To build with a different product version, pass `--release X.Y.Z` to `./build.sh`. Its package identity and checksum will change.
 
 ## Run the tests
 
@@ -57,10 +57,10 @@ The build reads the released Barlow glyph data from `assets/fonts/felucca_font.h
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements-build.txt
-python tools/gen_font.py /tmp/cherry-rain-font.h
-cmp /tmp/cherry-rain-font.h assets/fonts/felucca_font.h
+python tools/gen_font.py /tmp/rain-tree-font.h
+cmp /tmp/rain-tree-font.h assets/fonts/felucca_font.h
 ```
 
 The release font was generated with Pillow 11.3.0, FreeType 2.13.3 and no libraqm. Its header SHA‑256 is `a1895b7567893896b22f9da13287f6ed17798eccd568dc8bce5423949134486f`. Selecting another font set through `X0X_FONTSET` runs the generator during the build.
 
-The tree mesh is included in `firmware/src/app/cherry_model.inc`; `tools/make_cherry_tree.py` regenerates it with NumPy. The canopy colors and string models are also present in the source tree. The optional GIF preview uses Pillow and a host C compiler. Rendering the stereo orbit video also requires FFmpeg. The command-line hardware installer uses `mido` and `python-rtmidi`.
+The tree mesh is included in `firmware/src/app/cherry_model.inc`. To regenerate it, run `tools/make_cherry_tree.py` with NumPy installed. The canopy colors and string models are also present in the source tree. The optional GIF preview uses Pillow and a host C compiler. Rendering the stereo orbit video also requires FFmpeg. The command-line hardware installer uses `mido` and `python-rtmidi`.

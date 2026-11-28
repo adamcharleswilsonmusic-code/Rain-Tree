@@ -61,7 +61,7 @@ def render(output, seconds, fps):
         # GIF stores hundredths of a second. Alternate frame delays to keep
         # the full clip at the firmware clock rate (including common 12 fps).
         delays = [(round((i+1)*100/fps)-round(i*100/fps))*10 for i in range(len(images))]
-        images[0].save(output/"cherry-rain.gif",save_all=True,append_images=images[1:],
+        images[0].save(output/"rain-tree.gif",save_all=True,append_images=images[1:],
                        duration=delays,loop=0,disposal=1,optimize=False)
         scene.cherry_scene_init()
         # Four equally spaced azimuths with identical lighting and optics.
@@ -69,7 +69,7 @@ def render(output, seconds, fps):
         for i,time in enumerate([0,30000,60000,90000]):
             shot=frame(time,False)
             sheet.paste(shot,((i%2)*248,(i//2)*248))
-        sheet.save(output/"cherry-rain-orbit.png")
+        sheet.save(output/"rain-tree-orbit.png")
 
 if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)

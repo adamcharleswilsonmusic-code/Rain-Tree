@@ -154,6 +154,6 @@ int main(void)
     palette_cycle();
     visible_materials();
     paused_clock();
-    puts("Cherry canopy hue cycle passed.");
+    puts("Rain Tree canopy hue cycle passed.");
     return 0;
 }

@@ -1,16 +1,16 @@
 # Third-party notices
 
-Cherry Rain is distributed under the GNU General Public License, version 3 only (`GPL-3.0-only`). Its six synthesized voices, effects, tree geometry, canopy palette and animation were developed for this instrument. The platform, fonts and vendor components below have their own authors and notices. [GPL version 3](LICENSE)
+Rain Tree is distributed under the GNU General Public License, version 3 only (`GPL-3.0-only`). Its six synthesized voices, effects, tree geometry, canopy palette and animation were developed for this instrument. The platform, fonts and vendor components below have their own authors and notices. [GPL version 3](LICENSE)
 
 ## FM-1 platform and updater
 
-Copyright © 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments. Cherry Rain builds on Felucca through X0X and FoMni. This lineage supplies the hardware support, panel and startup code, audio and USB interfaces, flash storage, update loader and USB-MIDI installer. The derived sources retain their credits and use `GPL-3.0-only`. The release source and build instructions accompany the firmware. [Felucca](https://github.com/hugelton/Felucca) · [X0X](https://github.com/charlesvestal/fm1-x0x) · [Build instructions](BUILDING.md)
+Copyright © 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments. Rain Tree builds on Felucca through X0X and FoMni. This lineage supplies the hardware support, panel and startup code, audio and USB interfaces, flash storage, update loader and USB-MIDI installer. The derived sources retain their credits and use `GPL-3.0-only`. The release source and build instructions accompany the firmware. [Felucca](https://github.com/hugelton/Felucca) · [X0X](https://github.com/charlesvestal/fm1-x0x) · [Build instructions](BUILDING.md)
 
 ## Display fonts
 
-| Font | Use in Cherry Rain | Copyright and license |
+| Font | Use in Rain Tree | Copyright and license |
 | --- | --- | --- |
-| Barlow Semi Condensed | The default display face. The build renders glyphs from the bundled Medium, SemiBold and Bold font files. | Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1. [Barlow source](https://github.com/jpt/barlow) · [Copyright and license text](assets/fonts/Barlow-OFL.txt) |
+| Barlow Semi Condensed | The default display face. The release uses glyphs rendered from the bundled Medium, SemiBold and Bold font files. | Copyright 2017 The Barlow Project Authors. SIL Open Font License 1.1. [Barlow source](https://github.com/jpt/barlow) · [Copyright and license text](assets/fonts/Barlow-OFL.txt) |
 | Terminus | Alternative bitmap display face supplied in five BDF files. | Copyright © 2020 Dimitar Toshkov Zhekov. SIL Open Font License 1.1. [Font archive](https://github.com/retro-vault/font-vault) · [Copyright and license text](assets/fonts/Terminus-LICENSE.txt) |
 
 ## JieLi AC79 package components
