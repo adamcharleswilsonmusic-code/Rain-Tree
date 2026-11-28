@@ -4,7 +4,10 @@ Rain Tree is distributed under the GNU General Public License, version 3 only (`
 
 ## FM-1 platform and updater
 
-Copyright © 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments. Rain Tree builds on Felucca through X0X and FoMni. This lineage supplies the hardware support, panel and startup code, audio and USB interfaces, flash storage, update loader and USB-MIDI installer. The derived sources retain their credits and use `GPL-3.0-only`. The release source and build instructions accompany the firmware. [Felucca](https://github.com/hugelton/Felucca) · [X0X](https://github.com/charlesvestal/fm1-x0x) · [Build instructions](BUILDING.md)
+Copyright © 2026 Leo Kuroshita (@kurogedelic), Hügelton Instruments. Felucca provides the FM-1 hardware support, audio and USB interfaces, flash storage, update loader and USB-MIDI installer. Rain Tree distributes the derived platform code under GPL version 3 only and includes the corresponding source and build instructions. [Felucca](https://github.com/hugelton/Felucca) · [Build instructions](BUILDING.md)
+
+- **Charles Vestal** adapted the Felucca platform for X0X and FoMni. Rain Tree inherits that work, including its panel, startup code and platform interfaces. [X0X](https://github.com/charlesvestal/fm1-x0x) · [FoMni licensing and provenance](https://github.com/charlesvestal/fm1-fomni/blob/405ef41aef75f7e70afd6decc01505df07c708e9/LICENSING.md)
+- **ChanceTheMaker** contributed TRS MIDI input to Felucca. Rain Tree uses a port of that work to receive notes through the FM-1’s MIDI jack. [Original MIDI contribution](https://github.com/hugelton/Felucca/pull/8)
 
 ## Display fonts
 

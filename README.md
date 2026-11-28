@@ -49,4 +49,4 @@ The build guide covers the compiler and SDK, a fresh-checkout firmware build, an
 
 Dillon Bastan’s *Tree Tone* for Ableton Live inspired the idea of rain playing tuned branches. Rain Tree’s scene, sounds and controls were developed for the FM-1. [Read about Tree Tone](https://www.ableton.com/en/packs/inspired-nature/)
 
-Rain Tree uses the Felucca FM-1 platform by Leo Kuroshita and Hügelton Instruments, through X0X and FoMni. See the notices for the platform, fonts and the JieLi components used in the firmware package. [Third-party notices](THIRD_PARTY_NOTICES.md) · [GNU General Public License, version 3](LICENSE)
+Rain Tree uses the Felucca FM-1 platform by Leo Kuroshita and Hügelton Instruments. Charles Vestal adapted that platform for X0X and FoMni, and ChanceTheMaker contributed the TRS MIDI input used by Rain Tree. [Third-party notices](THIRD_PARTY_NOTICES.md) · [GNU General Public License, version 3](LICENSE)
